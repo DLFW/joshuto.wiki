@@ -6,6 +6,9 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 * Symlinks show the size of their target like other files and dirs show their size
 * Bug - Prompt not working (:)
 * Autocompletion for commands in the prompt
+* Mouse support for
+  * Changing tabs
+  * Opening dirs and files, and to "go up" when clicking  the parent column
 * File timestamps in the "status bar" are shown in local time zone
 * `rifle` as option for a file opener (check if it can be configured already)
 * Menu to propose programs to open a file

@@ -16,3 +16,21 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 * Image preview
 * Color in the textual preview
 * File opener could be an independent program (with options like `-l` and `-p` in `rifle`)
+
+
+## Linemode notes
+* [Custom linemode doc of ranger](https://github.com/ranger/ranger/wiki/Custom-linemodes)
+* [Metadata doc of ranger](https://github.com/ranger/ranger/wiki/Official-User-Guide#metadata)
+* The same could be provided for a custom footer bar; even per file type
+* Easy attributes:
+  * filename
+  * size
+  * symlink arrow
+  * Permissions long & short
+  * owner id & group id
+  * mtime (long & short?)
+* With a little extra effort:
+  * owner & group (by name)
+* Cool stuff which comes for some more costs:
+  * Git status
+  * result of custom scripts

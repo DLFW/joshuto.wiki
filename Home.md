@@ -2,14 +2,16 @@ This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiya
 
 This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for which Issues/PRs could be created.
 
-- [ ] Directories show they number of entries as size in the middle view
-- [ ] Symlinks show the size of their target like other files and dirs show their size
-- [ ] Bug - Prompt not working (:)
+- [x] Directories show they number of entries as size in the middle view
+- [x] Symlinks show the size of their target like other files and dirs show their size
+- [x] Bug - Prompt not working (:)
 - [ ] Autocompletion for commands in the prompt
-- [ ] Mouse support (seems to be in place for changing dirs with --feature mouse, but with a one-line-offset bug (border?))
+- [ ] Autocompletion for paths
+- [ ] Mouse support
+  - [x] Offset bug
   - [ ] Changing tabs
-  - [ ] Opening dirs and files, and to "go up" when clicking  the parent column
-- [ ] File timestamps in the "status bar" are shown in local time zone
+  - [ ] Opening files on click
+- [ ] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
 - [ ] Menu to propose programs to open a file
 - [ ] Textual preview

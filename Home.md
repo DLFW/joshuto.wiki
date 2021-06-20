@@ -10,7 +10,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [ ] Mouse support
   - [x] Offset bug
   - [ ] Changing tabs
-  - [ ] Opening files on click
+  - [ ] Opening files and going into dirs on right-click
 - [ ] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
 - [ ] Menu to propose programs to open a file

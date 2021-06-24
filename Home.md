@@ -36,6 +36,8 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
   * mtime (long & short?)
 * With a little extra effort:
   * owner & group (by name)
+  * line number
+  * relative line number
 * Cool stuff which comes for some more costs:
   * Git status
   * result of custom scripts

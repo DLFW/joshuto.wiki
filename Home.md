@@ -7,6 +7,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Bug - Prompt not working (:)
 - [ ] Custom linemodes with pre-defined fields or predefined linemodes
 - [ ] Custom linemodes with custom content
+- [ ] Selected files are indented
 - [ ] Autocompletion for commands in the prompt
 - [ ] Autocompletion for paths
 - [ ] Mouse support

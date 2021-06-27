@@ -53,7 +53,7 @@ I use [such a custom linemode](https://gitlab.com/DLF/dotfiles/-/blob/3e3de59312
 Predefined linemodes as those for ranger could also be offered in joshuto. Custom linemodes could be offered by some sub-process solution, an easy-plugin-class approach as in Python won't be an option here.
 
 ### Predefined Linemodes
-Instead of completely hard-coding each linemode, I would propose to put all available attributes into a map and to use some kind of template engine to fill the “label” of a files representation.
+Instead of completely hard-coding each linemode, I would propose to put all available attributes into a map and to use some kind of template engine to fill the “label” of a files representation. That would allow to customize linemodes later by just specifying a template string. A downside might be that all attributes need to be calculated for each file, no matter if they are required or not.
 
 (Does somebody know a nice template engine which is fast and on the feature level of Python’s `String.format`?)
 
@@ -71,7 +71,6 @@ With a little extra effort, these would also be possible:
   * line number
   * relative line number
 
-Other cool stuff like a files Git status would also be possible but with more effort.
-
+Other cool stuff like a file’s *Git status* would also be possible but with more effort.
 
 By the way, a similar template approach could be used later to make the footer customizable.

@@ -74,3 +74,8 @@ With a little extra effort, these would also be possible:
 Other cool stuff like a file’s *Git status* would also be possible but with more effort.
 
 By the way, a similar template approach could be used later to make the footer customizable.
+
+# Image Preview Notes
+* https://github.com/slavistan/lf-gadgets/tree/master/lf-ueberzug
+* https://github.com/Naheel-Azawy/stpv
+* https://github.com/OliverLew/dotfiles/tree/master/lf

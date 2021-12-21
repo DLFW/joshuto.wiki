@@ -5,6 +5,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
+- [ ] Different preview size limits for text files and binaries
 - [ ] Custom linemodes with pre-defined fields or predefined linemodes
 - [ ] Custom linemodes with custom content
 - [ ] Selected files are indented

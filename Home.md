@@ -24,6 +24,8 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [ ] Color in the textual preview
 - [ ] File opener could be an independent program (with options like `-l` and `-p` in `rifle`)
 
+# Bugs?
+* When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
 
 # Linemode notes
 

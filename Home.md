@@ -27,6 +27,9 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 # Bugs?
 * When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
 
+# Enhanced Scrolling
+https://github.com/ranger/ranger/blob/8181077f3b0afc7b6258a85d3a03b7bce23d316c/ranger/config/rc.conf#L205
+
 # Linemode notes
 
 ## Linemodes in Ranger

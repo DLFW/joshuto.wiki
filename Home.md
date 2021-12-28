@@ -27,8 +27,19 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 # Bugs?
 * When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
 
-# Enhanced Scrolling
-https://github.com/ranger/ranger/blob/8181077f3b0afc7b6258a85d3a03b7bce23d316c/ranger/config/rc.conf#L205
+# Continuous Scrolling
+When dir lists are longer than the visible area, Joshuto provides some “paging” behavior: When crossing the upper or lower border of a visible dir list with the cursor, Joshuto ”turns the page” and shows the next _n_ entries.
+
+This is different from the behavior of most other programs, including ranger and lf, where the list of entries is continuously scrolled when the cursor reaches or comes close to the relevant border. Ranger has this distance from where the programs moves the list instead of the cursor [configurable](https://github.com/ranger/ranger/blob/8181077f3b0afc7b6258a85d3a03b7bce23d316c/ranger/config/rc.conf#L205).
+
+This scrolling behavior has some advantages: Eyes don't have to jump when the “page turns”, one can always see the surrounding files when checking a list of files and so on.
+
+This behavior should be implemented for Joshuto.
+
+Proposal: Introduce a configuration parameter like ranger. If it's specified, behave like ranger, if not, use the current paging strategy.
+
+If there are no obligations, I can pick this up soon.
+
 
 # Linemode notes
 

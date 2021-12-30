@@ -19,9 +19,9 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [ ] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
 - [ ] Menu to propose programs to open a file
-- [ ] Textual preview
-- [ ] Image preview
-- [ ] Color in the textual preview
+- [x] Textual preview
+- [x] Image preview
+- [x] Color in the textual preview
 - [ ] File opener could be an independent program (with options like `-l` and `-p` in `rifle`)
 
 # Bugs?

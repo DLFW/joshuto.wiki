@@ -5,6 +5,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
+- [ ] Sort strategy per tab
 - [ ] Different preview size limits for text files and binaries
 - [ ] Custom linemodes with pre-defined fields or predefined linemodes
 - [ ] Custom linemodes with custom content
@@ -18,11 +19,10 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [ ] Fix: Buffered key-presses (scrolling runs after when releasing key)
 - [ ] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
-- [ ] Menu to propose programs to open a file
+  - [ ] Menu to propose programs to open a file (with options like `-l` and `-p` in `rifle`)
 - [x] Textual preview
 - [x] Image preview
 - [x] Color in the textual preview
-- [ ] File opener could be an independent program (with options like `-l` and `-p` in `rifle`)
 
 # Bugs?
 * When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.

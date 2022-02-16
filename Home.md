@@ -5,6 +5,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
+- [ ] g, gg, and G mark files in between when in visual mode
 - [ ] Sort strategy per tab
 - [ ] Different preview size limits for text files and binaries
 - [ ] Custom linemodes with pre-defined fields or predefined linemodes

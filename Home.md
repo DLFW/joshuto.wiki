@@ -37,6 +37,30 @@ Ranger:
 * Seems the V-mode marked files are not actually selected until normal-mode is entered again.
 * Entering a command also ends V-mode
 * Visual-mode is indicated in status bar
+ 
+Brainstorm:
+```mermaid
+classDiagram
+class Mode {
+  <<enum>>
+  + normal
+  + visual
+}
+class AppContext {
+  + enter_visual()
+  + enter_normal()
+}
+class Command {
+  <<enum>>
+  + bool: keeps_visual()
+}
+
+AppContext *--> Mode
+AppContext *--> TabContext
+TabContext --> Tab : current
+Main --> Command
+```
+
 
 
 # Linemode notes

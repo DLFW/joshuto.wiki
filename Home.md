@@ -5,12 +5,13 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
-- [ ] Add visual mode. g, gg, and G mark files in between when in visual mode. Visual mode in ranger is per tab and left when changing tab.
-- [ ] Sort strategy per tab
+- [ ] Bulk-Rename: rename only curosor-file if no selection (like ranger)
+- [ ] Add visual mode. g, gg, and G mark files in between when in visual mode.
+- [x] Sort strategy per tab
 - [ ] Different preview size limits for text files and binaries
 - [ ] Custom linemodes with pre-defined fields or predefined linemodes
 - [ ] Custom linemodes with custom content
-- [ ] Selected files are indented
+- [x] Selected files are indented
 - [ ] Autocompletion for commands in the prompt
 - [ ] Autocompletion for paths
 - [ ] Mouse support
@@ -27,6 +28,15 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 
 # Bugs?
 * When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
+
+# Visual-mode notes
+Ranger:
+* Visual mode in ranger is per tab and left when changing tab. (V-marks turned into selection)
+* Escapes end V-mode
+* When moving V over previously selected files and then back, the old selection is still there.
+* Seems the V-mode marked files are not actually selected until normal-mode is entered again.
+* Entering a command also ends V-mode
+* Visual-mode is indicated in status bar
 
 
 # Linemode notes

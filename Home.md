@@ -30,6 +30,8 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 * When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
 
 # Visual-mode notes
+When doing the color stuff, this might fix Issue 156
+
 Ranger:
 * Visual mode in ranger is per tab and left when changing tab. (V-marks turned into selection)
 * Escapes end V-mode

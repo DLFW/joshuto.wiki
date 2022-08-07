@@ -33,33 +33,36 @@ from the application's logic.
 # Contexts
 The application status is stored in some “context” structs.
 The top of the context hierarchy is the `AppContext`.
-```plantuml
-@startuml
-object AppContext
-object TabContext
-TabContext : index: usize
+```mermaid
+classDiagram
+class TabContext {
+ +index: usize
+}
 
-object JoshutoTab
-JoshutoTab : - _cwd: path::PathBuf 
-JoshutoTab : + cwd() -> path::Path 
-JoshutoTab : + set_cwd(path::Path)
-JoshutoTab : curr_list_ref() -> JoshutoDirList
-JoshutoTab : parent_list_ref() -> JoshutoDirList
-JoshutoTab : child_list_ref() -> JoshutoDirList
+class JoshutoTab {
+ - _cwd: path::PathBuf 
+ + cwd() -> path::Path 
+ + set_cwd(path::Path)
+ curr_list_ref() -> JoshutoDirList
+ parent_list_ref() -> JoshutoDirList
+ child_list_ref() -> JoshutoDirList
+}
 
-object JoshutoHistory <<type>>
-object DirectoryHistory <<trait>>
-map HashMap {
-    PathBuf => JoshutoDirList
+class JoshutoHistory {<<type>>}
+class DirectoryHistory {
+<<trait>>
+}
+class HashMap {
+    <<PathBuf => JoshutoDirList>>
 }
 
 
-AppContext *- TabContext
-TabContext *- "*" JoshutoTab
-JoshutoTab *- JoshutoHistory
+AppContext *-- TabContext
+TabContext *-- "*" JoshutoTab
+JoshutoTab *-- JoshutoHistory
 HashMap <|-- JoshutoHistory 
 DirectoryHistory <|-- JoshutoHistory 
-@enduml
+
 ```
 
 # Preview

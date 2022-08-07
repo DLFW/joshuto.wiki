@@ -59,6 +59,7 @@ class DirectoryHistory {
 class JoshutoDirList {
  + index
  + Iterator: iter_selected()
+ + Iterator: iter_selected_mut()
 }
 
 class JoshutoDirEntry {

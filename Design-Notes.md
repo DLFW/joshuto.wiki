@@ -58,6 +58,11 @@ class DirectoryHistory {
 
 class JoshutoDirList {
  + index
+ + Iterator: iter_selected()
+}
+
+class JoshutoDirEntry {
+ + bool: selected
 }
 
 
@@ -66,6 +71,7 @@ TabContext *-- "*" JoshutoTab
 JoshutoTab *-- JoshutoHistory 
 DirectoryHistory <|-- JoshutoHistory
 DirectoryHistory *--> "*" JoshutoDirList
+JoshutoDirList *--> "*"  JoshutoDirEntry
 
 ```
 

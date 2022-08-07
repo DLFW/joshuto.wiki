@@ -5,24 +5,24 @@ creates the central `AppContext` struct, and creates the UI backend.
 Afterwards, the `run` function in `run.rs` is called which implements
 the the main-loop.
 
-```plantuml
-@startuml
-object fn_run
-fn_run : main-loop
+```mermaid
+classDiagram
 
-object AppContext
-AppContext : -config: AppConfig
-AppContext : +events: Events
-AppContext : +quit: QuitType
-AppContext : +fn poll_event()
+class fn_run {
+    fn_run: main-loop
+  }
 
-object TuiBackend
-object AppKeyMapping
+class AppContext {
+  -config: AppConfig
+  +events: Events
+  +quit: QuitType
+  +poll_event()
+}
 
-fn_run *- AppContext : context
-fn_run *- TuiBackend : backend
-fn_run *- AppKeyMapping : keymap
-@enduml
+
+fn_run *--> AppContext : context
+fn_run *--> TuiBackend : backend
+fn_run *--> AppKeyMapping : keymap
 ```
 The main-loop blocks until an event in the `AppContext`'s event queue arrives.
 Each event is handled in one cycle of the event-loop.

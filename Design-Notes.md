@@ -102,22 +102,14 @@ tab is done in `commands::reload::reload_dirlist()`.
 
 # Heap
 
-```plantuml
-@startuml
-object AppContext
-object Events
-object AppConfig
-object TuiBackend
-object AppKeyMapping
-object fn_run
+```mermaid
+classDiagram
 
+AppContext *--  Events : events
+AppContext *--  AppConfig : config
 
-AppContext *-  Events : events
-AppContext *-  AppConfig : config
+fn_run *-- AppContext : context
+fn_run *-- TuiBackend : backend
+fn_run *-- AppKeyMapping : keymap
 
-fn_run *- AppContext : context
-fn_run *- TuiBackend : backend
-fn_run *- AppKeyMapping : keymap
-
-@enduml
 ```

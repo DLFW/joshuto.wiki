@@ -48,20 +48,24 @@ class JoshutoTab {
  child_list_ref() -> JoshutoDirList
 }
 
-class JoshutoHistory {<<type>>}
+class JoshutoHistory {
+<<type>>
+<<HashMap<PathBuf => JoshutoDirList> >>
+}
 class DirectoryHistory {
 <<trait>>
 }
-class HashMap {
-    <<PathBuf => JoshutoDirList>>
+
+class JoshutoDirList {
+ + index
 }
 
 
 AppContext *-- TabContext
 TabContext *-- "*" JoshutoTab
-JoshutoTab *-- JoshutoHistory
-HashMap <|-- JoshutoHistory 
-DirectoryHistory <|-- JoshutoHistory 
+JoshutoTab *-- JoshutoHistory 
+DirectoryHistory <|-- JoshutoHistory
+DirectoryHistory *--> "*" JoshutoDirList
 
 ```
 

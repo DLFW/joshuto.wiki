@@ -39,6 +39,7 @@ Ranger:
 * Seems the V-mode marked files are not actually selected until normal-mode is entered again.
 * Entering a command also ends V-mode
 * Visual-mode is indicated in status bar
+* Side-note: Ranger uses filter per “DirList”: they stay persistent per tab+directory, but are not applied to other directories in the same tab
  
 Brainstorm:
 ```mermaid

@@ -32,6 +32,7 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 # Visual-mode notes
 * When doing the color stuff, this might fix Issue 156
 * When reloading dir (e.g. after bb), permanent_selection shall be preserved
+* Add escape-command
 
 Ranger:
 * Visual mode in ranger is per tab and left when changing tab. (V-marks turned into selection)

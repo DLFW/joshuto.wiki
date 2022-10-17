@@ -6,10 +6,10 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
 - [ ] Bulk-Rename: rename only curosor-file if no selection (like ranger)
-- [ ] Add visual mode. g, gg, and G mark files in between when in visual mode.
+- [x] Add visual mode. g, gg, and G mark files in between when in visual mode.
 - [x] Sort strategy per tab
 - [ ] Different preview size limits for text files and binaries
-- [ ] Custom linemodes with pre-defined fields or predefined linemodes
+- [x] Custom linemodes with pre-defined fields or predefined linemodes
 - [ ] Custom linemodes with custom content
 - [x] Selected files are indented
 - [ ] Autocompletion for commands in the prompt
@@ -17,8 +17,8 @@ This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for w
 - [ ] Mouse support
   - [x] Offset bug
   - [ ] Changing tabs
-  - [ ] Opening files and going into dirs on right-click
-- [ ] Fix: Buffered key-presses (scrolling runs after when releasing key)
+  - [x] Opening files and going into dirs on right-click
+- [x] Fix: Buffered key-presses (scrolling runs after when releasing key)
 - [ ] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
   - [ ] Menu to propose programs to open a file (with options like `-l` and `-p` in `rifle`)

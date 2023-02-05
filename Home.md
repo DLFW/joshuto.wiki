@@ -1,11 +1,17 @@
 This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiyaa/joshuto.
 
-This wiki page is just a tiny backlog to collect thoughts on Features/Bugs for which Issues/PRs could be created.
+# Ongoing
+* Add `--cursor` switch to `new_tab` to open with cursored dir
+* Remove `-c` to not confuse it with `--current`
+
+# Enhancements
+
+This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
 
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
-- [ ] Bulk-Rename: rename only curosor-file if no selection (like ranger)
+- [x] Bulk-Rename: rename only curosor-file if no selection (like ranger)
 - [x] Add visual mode. g, gg, and G mark files in between when in visual mode.
 - [x] Sort strategy per tab
 - [ ] Different preview size limits for text files and binaries

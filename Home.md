@@ -10,6 +10,8 @@ This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiya
 
 This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
 
+- [ ] Open files with absolute paths (for issue 208)
+- [ ] Proper tab representation
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)

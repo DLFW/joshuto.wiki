@@ -1,10 +1,10 @@
 This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiyaa/joshuto.
+And this wiki is just my personal notebook of stuff I would like to have in Joshuto and I might
+consider to contribute.
 
-# Ongoing
-* Move argument logic into new enum in `src/config/option/` like `select_option.rs`
-* For `d`, use the dir-handling like in `cd` so that stupid relative paths are considered
-* Add `--cursor` switch to `new_tab` to open with cursored dir
-* Remove `-c` to not confuse it with `--current`
+# Notes
+* Some of the features will need a template engine. Candidates:
+  * [TinyTemplate](https://github.com/bheisler/TinyTemplate)
 
 # Enhancements
 

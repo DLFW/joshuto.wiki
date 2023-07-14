@@ -36,8 +36,10 @@ This wiki page is just a tiny backlog and notebook to collect thoughts on Featur
 - [x] Image preview
 - [x] Color in the textual preview
 
-# Bugs?
-* When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
+# Bugs
+* ? When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
+* The size of a dir is reduced to the number of "filtered" files. That's confusing and kind of wrong.
+  The size of a dir must not change when a filter is set.
 
 # Visual-mode notes
 * When doing the color stuff, this might fix Issue 156

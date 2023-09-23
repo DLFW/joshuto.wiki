@@ -19,6 +19,10 @@ consider to contribute.
 This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
 
 - [ ] Open files with absolute paths (for issue 208)
+- [ ] Stuff for [Issue 241](https://github.com/kamiyaa/joshuto/issues/241) 
+  - [ ] Allow variables for all commands
+  - [ ] Provide list of tabs as variable
+  - [ ] Provide stdout of last shell/spawn as variable
 - [ ] Proper tab representation
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
@@ -37,7 +41,7 @@ This wiki page is just a tiny backlog and notebook to collect thoughts on Featur
   - [ ] Changing tabs
   - [x] Opening files and going into dirs on right-click
 - [x] Fix: Buffered key-presses (scrolling runs after when releasing key)
-- [ ] Show file timestamps in the "status bar" in local time zone
+- [x] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
   - [ ] Menu to propose programs to open a file (with options like `-l` and `-p` in `rifle`)
 - [x] Textual preview

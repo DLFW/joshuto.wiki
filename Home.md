@@ -2,6 +2,14 @@ This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiya
 And this wiki is just my personal notebook of stuff I would like to have in Joshuto and I might
 consider to contribute.
 
+# ToDos for Fancy TabLine
+* remove old tab-widget
+* Maybe use different short for current tab (the shortened algorithm from the former solution?)
+* Create a good ASCII-variant and make it default
+* Create a Nerdfont-variant as example
+* Write docs
+* Maybe create a Unicode-variant with common unicode chars
+
 # Notes
 * Some of the features will need a template engine. Candidates:
   * [TinyTemplate](https://github.com/bheisler/TinyTemplate)

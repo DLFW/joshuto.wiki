@@ -24,6 +24,7 @@ consider to contribute.
 
 This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
 
+- [ ] Update `file_previews.md` (completely outdated)
 - [ ] Open files with absolute paths (for issue 208)
 - [ ] Stuff for [Issue 241](https://github.com/kamiyaa/joshuto/issues/241) 
   - [ ] Allow variables for all commands

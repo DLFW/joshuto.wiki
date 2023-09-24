@@ -5,6 +5,7 @@ consider to contribute.
 # ToDos for Fancy TabLine
 * remove old tab-widget
 * clean-up top-line widget
+* "tab_bar_display_mode" won't be used anymore ⇒ clean up
 * Maybe use different short for current tab (the shortened algorithm from the former solution?)...
 * ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
 * Rename config attributes (color -> style)

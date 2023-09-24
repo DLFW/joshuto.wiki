@@ -6,7 +6,7 @@ consider to contribute.
 ## ToDos or initial PR
 - [x] remove old tab-widget
 - [x] clean-up top-line widget
-- [ ] Rename config attributes (color -> style)
+- [x] Rename config attributes (color -> style)
 - [ ] Re-think how styles are derived
 - [ ] Create a good ASCII-variant and make it default
 - [ ] Create a Nerdfont-variant as example

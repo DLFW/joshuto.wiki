@@ -8,8 +8,8 @@ consider to contribute.
 - [x] clean-up top-line widget
 - [x] Rename config attributes (color -> style)
 - [x] Re-think how styles are derived
-- [ ] Create a good ASCII-variant and make it default
-- [ ] Create a Nerdfont-variant as example
+- [x] Create a good ASCII-variant and make it default
+- [x] Create a Nerdfont-variant as example
 - [ ] Write docs
 - [ ] Maybe create a Unicode-variant with common unicode chars
 

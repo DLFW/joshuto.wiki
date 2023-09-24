@@ -12,6 +12,7 @@ consider to contribute.
 - [x] Create a Nerdfont-variant as example
 - [ ] Write docs
 - [ ] Maybe create a Unicode-variant with common unicode chars
+- [ ] Check - clippy - fmt - squash - check - PR
 
 ## Enhancements
 - [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...

@@ -2,13 +2,10 @@ This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiya
 And this wiki is just my personal notebook of stuff I would like to have in Joshuto and I might
 consider to contribute.
 
-# ToDos for Fancy TabLine
+# Fancy TabLine
+## ToDos or initial PR
 - [x] remove old tab-widget
-- [ ] clean-up top-line widget
-- [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...
-- [ ] ...make the index-label divider (": ") configurable
-- [ ] Maybe use different short for current tab (the shortened algorithm from the former solution?)...
-- [ ] ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
+- [x] clean-up top-line widget
 - [ ] Rename config attributes (color -> style)
 - [ ] Re-think how styles are derived
 - [ ] Create a good ASCII-variant and make it default
@@ -16,6 +13,18 @@ consider to contribute.
 - [ ] Write docs
 - [ ] Maybe create a Unicode-variant with common unicode chars
 
+## Enhancements
+- [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...
+- [ ] ...make the index-label divider (": ") configurable
+- [ ] Maybe use different short for current tab (the shortened algorithm from the former solution?)...
+- [ ] ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
+
+Possible configuration items:
+- [ ] Tab number mode {always, never, multiple}
+- [ ] index-label-divider (String, default ": ")
+- [ ] Short mode {last dir, shortened path}
+- [ ] Shorten home dir (bool)
+- [ ] Shorten-dir-to-str-map (e.g. {`/run/media/me` => 💽 })
 
 # Notes
 * Some of the features will need a template engine. Candidates:

@@ -7,7 +7,7 @@ consider to contribute.
 - [x] remove old tab-widget
 - [x] clean-up top-line widget
 - [x] Rename config attributes (color -> style)
-- [ ] Re-think how styles are derived
+- [x] Re-think how styles are derived
 - [ ] Create a good ASCII-variant and make it default
 - [ ] Create a Nerdfont-variant as example
 - [ ] Write docs

@@ -3,18 +3,19 @@ And this wiki is just my personal notebook of stuff I would like to have in Josh
 consider to contribute.
 
 # ToDos for Fancy TabLine
-* remove old tab-widget
-* clean-up top-line widget
-* "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...
-* ...make the index-label divider (": ") configurable
-* Maybe use different short for current tab (the shortened algorithm from the former solution?)...
-* ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
-* Rename config attributes (color -> style)
-* Re-think how styles are derived
-* Create a good ASCII-variant and make it default
-* Create a Nerdfont-variant as example
-* Write docs
-* Maybe create a Unicode-variant with common unicode chars
+- [x] remove old tab-widget
+- [ ] clean-up top-line widget
+- [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...
+- [ ] ...make the index-label divider (": ") configurable
+- [ ] Maybe use different short for current tab (the shortened algorithm from the former solution?)...
+- [ ] ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
+- [ ] Rename config attributes (color -> style)
+- [ ] Re-think how styles are derived
+- [ ] Create a good ASCII-variant and make it default
+- [ ] Create a Nerdfont-variant as example
+- [ ] Write docs
+- [ ] Maybe create a Unicode-variant with common unicode chars
+
 
 # Notes
 * Some of the features will need a template engine. Candidates:

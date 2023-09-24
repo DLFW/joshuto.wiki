@@ -25,6 +25,7 @@ Possible configuration items:
 - [ ] index-label-divider (String, default ": ")
 - [ ] Short mode {last dir, shortened path}
 - [ ] Shorten home dir (bool)
+- [ ] Shorten Git-roots (Option<String>)
 - [ ] Shorten-dir-to-str-map (e.g. {`/run/media/me` => 💽 })
 
 # Notes

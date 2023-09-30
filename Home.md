@@ -14,6 +14,7 @@ consider to contribute.
 - [ ] Maybe create a Unicode-variant with common unicode chars
 - [x] Check - clippy - fmt - squash - check - PR
 - [ ] Remove display mode option and command
+- [ ] Link Documentation
 
 ## Enhancements
 - [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...

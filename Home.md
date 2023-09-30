@@ -13,7 +13,7 @@ consider to contribute.
 - [x] Write docs
 - [ ] Maybe create a Unicode-variant with common unicode chars
 - [x] Check - clippy - fmt - squash - check - PR
-- [ ] Check display-mode and other config-options for being adapted/removed
+- [ ] Remove display mode option and command
 
 ## Enhancements
 - [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...

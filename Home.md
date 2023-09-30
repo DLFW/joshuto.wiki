@@ -10,9 +10,10 @@ consider to contribute.
 - [x] Re-think how styles are derived
 - [x] Create a good ASCII-variant and make it default
 - [x] Create a Nerdfont-variant as example
-- [ ] Write docs
+- [x] Write docs
 - [ ] Maybe create a Unicode-variant with common unicode chars
-- [ ] Check - clippy - fmt - squash - check - PR
+- [x] Check - clippy - fmt - squash - check - PR
+- [ ] Check display-mode and other config-options for being adapted/removed
 
 ## Enhancements
 - [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...

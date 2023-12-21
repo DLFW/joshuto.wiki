@@ -2,6 +2,34 @@ This repo is just a fork of Joshuto's upstream repo at https://github.com/kamiya
 And this wiki is just my personal notebook of stuff I would like to have in Joshuto and I might
 consider to contribute.
 
+# Fancy TabLine
+## ToDos or initial PR
+- [x] remove old tab-widget
+- [x] clean-up top-line widget
+- [x] Rename config attributes (color -> style)
+- [x] Re-think how styles are derived
+- [x] Create a good ASCII-variant and make it default
+- [x] Create a Nerdfont-variant as example
+- [x] Write docs
+- [ ] Maybe create a Unicode-variant with common unicode chars
+- [x] Check - clippy - fmt - squash - check - PR
+- [ ] Remove display mode option and command
+- [ ] Link Documentation
+
+## Enhancements
+- [ ] "tab_bar_display_mode" won't be used anymore ⇒ clean up or re-use for new solution; also...
+- [ ] ...make the index-label divider (": ") configurable
+- [ ] Maybe use different short for current tab (the shortened algorithm from the former solution?)...
+- [ ] ...Or maybe make that optional for all tabs as short (sounds more robust to me...)
+
+Possible configuration items:
+- [ ] Tab number mode {always, never, multiple}
+- [ ] index-label-divider (String, default ": ")
+- [ ] Short mode {last dir, shortened path}
+- [ ] Shorten home dir (bool)
+- [ ] Shorten Git-roots (Option<String>)
+- [ ] Shorten-dir-to-str-map (e.g. {`/run/media/me` => 💽 })
+
 # Notes
 * Some of the features will need a template engine. Candidates:
   * [TinyTemplate](https://github.com/bheisler/TinyTemplate)
@@ -10,8 +38,14 @@ consider to contribute.
 
 This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
 
+- [ ] Update `file_previews.md` (completely outdated)
 - [ ] Open files with absolute paths (for issue 208)
 - [x] Proper tab representation
+- [ ] Stuff for [Issue 241](https://github.com/kamiyaa/joshuto/issues/241) 
+  - [ ] Allow variables for all commands
+  - [ ] Provide list of tabs as variable
+  - [ ] Provide stdout of last shell/spawn as variable
+- [ ] Proper tab representation
 - [x] Directories show they number of entries as size in the middle view
 - [x] Symlinks show the size of their target like other files and dirs show their size
 - [x] Bug - Prompt not working (:)
@@ -29,15 +63,17 @@ This wiki page is just a tiny backlog and notebook to collect thoughts on Featur
   - [ ] Changing tabs
   - [x] Opening files and going into dirs on right-click
 - [x] Fix: Buffered key-presses (scrolling runs after when releasing key)
-- [ ] Show file timestamps in the "status bar" in local time zone
+- [x] Show file timestamps in the "status bar" in local time zone
 - [ ] `rifle` as option for a file opener (check if it can be configured already)
   - [ ] Menu to propose programs to open a file (with options like `-l` and `-p` in `rifle`)
 - [x] Textual preview
 - [x] Image preview
 - [x] Color in the textual preview
 
-# Bugs?
-* When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
+# Bugs
+* ? When trying to open a deleted tag dir, joshuto asks how to open it. Check if entering a deleted dir causes the same problem.
+* The size of a dir is reduced to the number of "filtered" files. That's confusing and kind of wrong.
+  The size of a dir must not change when a filter is set.
 
 # Visual-mode notes
 * When doing the color stuff, this might fix Issue 156

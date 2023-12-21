@@ -1,4 +1,7 @@
-This will need string templates.
+Trigger:
+https://github.com/kamiyaa/joshuto/issues/233
+
+This may need string templates if delimiters and format shall be configurable.
 
 # User (@host) widget
 Provide "show user" options [always, never, ssh]
@@ -23,9 +26,10 @@ show_user :=
    if tab_count > 1 then len(tab_ellipses) else 0
 )
 ```
+Hmmmm......
 
 # Tab Ellipses
-Std. Format: ` 2«|` bla bla `|12»`
+Std. Format: ` «2|` bla bla `|12»`
 
 
 Configurable in `theme.toml`:
@@ -42,7 +46,7 @@ The template strings can be added in a 2nd step but it should be kept in mind fo
 (Keep size-calculations flexible.)
 
 # Tab label
-Let's define three formats:
+Let's define some formats:
 * Full: `/from/root/foo` or `~/from/home/foo` if under `$HOME`
 * Short: `/f/r/foo` or `~/f/h/foo` if under `$HOME`
 * Cut: `foo` (only last dir)

@@ -34,6 +34,11 @@ Possible configuration items:
 * Some of the features will need a template engine. Candidates:
   * [TinyTemplate](https://github.com/bheisler/TinyTemplate)
 
+## PR
+Reply-snip-snap
+
+**Some strategic thoughts:** I mentioned in #450 that I'm working on a [thumbnailing library](https://gitlab.com/allmytoes/allmytoes/) and that I want to extend it for non-image types at some time. If `ratatui-image` would use real thumbs via that lib, that would be a performance gain and would also provide thumbs for some files other than images in the future, once I have implemented [that feature](https://gitlab.com/allmytoes/allmytoes/-/issues/13). The [XDG/freedesktop thumbs](https://specifications.freedesktop.org/thumbnail-spec/thumbnail-spec-latest.html), that the library returns, have certain meta-data fields (like width and height for images) which could be used as default text information with the `ratatui-image`-mechanism. However, there will always be other information users might want to add to the preview. For me, this is for example _tags_ from [TMSU](https://github.com/oniony/TMSU). No hard-coded solution will  ever be able to cover that unless we create a huge feature-creep. Personally (I'm not the maintainer 😉, just my two cents), I would not like to create another silo solution. We will have two preview-solutions in parallel with partially overlapping functionality but both not making users happy. If somehow possible, I would really appreciate if the `ratatui-image` solution could be done in a way that it can replace the hook-solution in the mid-term. That would mean to exists in parallel to text-base previews for me. The hooks as such can even stay (one can use the for other stuff), but we could remove the documentation for the intricate hook-based image previews. That would make life for new users way simpler and also preserve Joshuto's cool (and pretty unique) ability to show text and image previews in parallel.
+
 # Enhancements
 
 This wiki page is just a tiny backlog and notebook to collect thoughts on Features/Bugs for which Issues/PRs could be created for myself.
